@@ -1,0 +1,261 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "buf@latest": {
+      "last_modified": "2026-02-08T07:51:33Z",
+      "resolved": "github:NixOS/nixpkgs/fef9403a3e4d31b0a23f0bacebbec52c248fbb51#buf",
+      "source": "devbox-search",
+      "version": "1.64.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/3vjnviy91q9nrrb62flni35mhi79g5lb-buf-1.64.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/3vjnviy91q9nrrb62flni35mhi79g5lb-buf-1.64.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/92z9a8zjsbzp67ah952km0kh20pn3cnd-buf-1.64.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/92z9a8zjsbzp67ah952km0kh20pn3cnd-buf-1.64.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/jhpgw1ra5w2ln5z1l6j8prx9w42d26i4-buf-1.64.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/jhpgw1ra5w2ln5z1l6j8prx9w42d26i4-buf-1.64.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r1qd4k5g46dpqab8539w8hl21q3522v4-buf-1.64.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r1qd4k5g46dpqab8539w8hl21q3522v4-buf-1.64.0"
+        }
+      }
+    },
+    "docker-compose@latest": {
+      "last_modified": "2026-01-23T17:20:52Z",
+      "resolved": "github:NixOS/nixpkgs/a1bab9e494f5f4939442a57a58d0449a109593fe#docker-compose",
+      "source": "devbox-search",
+      "version": "5.0.2",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/5m66j597gc5xxrw4i771115ssiamwgcp-docker-compose-5.0.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/5m66j597gc5xxrw4i771115ssiamwgcp-docker-compose-5.0.2"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ql274iipj65j2mnflch20qswx5i8arly-docker-compose-5.0.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/ql274iipj65j2mnflch20qswx5i8arly-docker-compose-5.0.2"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6l4vsafryxq4rcgv169jcngv3r3zk0fz-docker-compose-5.0.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/6l4vsafryxq4rcgv169jcngv3r3zk0fz-docker-compose-5.0.2"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xp2mhavbapm2lvwfzh8c05gfrb70qhmy-docker-compose-5.0.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/xp2mhavbapm2lvwfzh8c05gfrb70qhmy-docker-compose-5.0.2"
+        }
+      }
+    },
+    "flutter@latest": {
+      "last_modified": "2026-02-13T23:34:13Z",
+      "resolved": "github:NixOS/nixpkgs/7d2ae6d8b8b697b5114a4249d0d958ee5f23d8fe#flutter",
+      "source": "devbox-search",
+      "version": "3.41.0-sdk-links",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/n9kmyr0437aplrsydv2zflsbknb8p384-flutter-wrapped-3.41.0-sdk-links",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/n9kmyr0437aplrsydv2zflsbknb8p384-flutter-wrapped-3.41.0-sdk-links"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w04pdxa8l6z5bl6lybydbqfqcjd2ip6k-flutter-wrapped-3.41.0-sdk-links",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w04pdxa8l6z5bl6lybydbqfqcjd2ip6k-flutter-wrapped-3.41.0-sdk-links"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/v66lgdg3gcmfj1qybi74y88vk66759jj-flutter-wrapped-3.41.0-sdk-links",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/v66lgdg3gcmfj1qybi74y88vk66759jj-flutter-wrapped-3.41.0-sdk-links"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/20wynalh1a80y0yw9hlai6l7mgkij152-flutter-wrapped-3.41.0-sdk-links",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/20wynalh1a80y0yw9hlai6l7mgkij152-flutter-wrapped-3.41.0-sdk-links"
+        }
+      }
+    },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-01-30T02:32:49Z",
+      "resolved": "github:NixOS/nixpkgs/6308c3b21396534d8aaeac46179c14c439a89b8a?lastModified=1769740369"
+    },
+    "go@latest": {
+      "last_modified": "2026-02-11T12:16:34Z",
+      "resolved": "github:NixOS/nixpkgs/8482c7ded03bae7550f3d69884f1e611e3bd19e8#go_1_26",
+      "source": "devbox-search",
+      "version": "1.26.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/sz1ry9vf187bzdvsalla73ycxwfjv3pq-go-1.26.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/sz1ry9vf187bzdvsalla73ycxwfjv3pq-go-1.26.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1wl6q7df9z3p8gambi2ndp5s5igr4h61-go-1.26.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1wl6q7df9z3p8gambi2ndp5s5igr4h61-go-1.26.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r5bwcb31acswg4nirdblmz1zzkci6bj3-go-1.26.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r5bwcb31acswg4nirdblmz1zzkci6bj3-go-1.26.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/kgwkx0l54snkkgzbmg8cw89i1g8v1dqw-go-1.26.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/kgwkx0l54snkkgzbmg8cw89i1g8v1dqw-go-1.26.0"
+        }
+      }
+    },
+    "jdk21": {
+      "resolved": "github:NixOS/nixpkgs/6308c3b21396534d8aaeac46179c14c439a89b8a#jdk21",
+      "source": "nixpkg"
+    },
+    "protobuf@latest": {
+      "last_modified": "2026-01-23T17:20:52Z",
+      "resolved": "github:NixOS/nixpkgs/a1bab9e494f5f4939442a57a58d0449a109593fe#protobuf",
+      "source": "devbox-search",
+      "version": "32.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/krmyknvyfr9wi1ggwyrqqs0x3ssj91j9-protobuf-32.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/krmyknvyfr9wi1ggwyrqqs0x3ssj91j9-protobuf-32.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/dwijmsqfisk5kj8kykw4cnfmz7086gv6-protobuf-32.1",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/2yy796qdpm0sg68hs7l8lnq5g476b36z-protobuf-32.1-debug"
+            }
+          ],
+          "store_path": "/nix/store/dwijmsqfisk5kj8kykw4cnfmz7086gv6-protobuf-32.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/hks7kpdlgx8v4n75yfq3lla03myyfhf2-protobuf-32.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/hks7kpdlgx8v4n75yfq3lla03myyfhf2-protobuf-32.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/kiqarh0s4z2kcd7p3sq049kcc85syww8-protobuf-32.1",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/66yxx9v7hm7aq2fl3zqjjl6s42kwdknd-protobuf-32.1-debug"
+            }
+          ],
+          "store_path": "/nix/store/kiqarh0s4z2kcd7p3sq049kcc85syww8-protobuf-32.1"
+        }
+      }
+    }
+  }
+}

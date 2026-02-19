@@ -1,0 +1,20 @@
+You are helping me build a todo app from scratch. Before writing any code, I want to go through a structured planning phase with me.
+
+Start in plan mode. Ask me questions across the following areas — one group at a time, wait for my answers before moving on:
+
+1. **Features & UX** – What core features do I need? (e.g. tasks, subtasks, due dates, priorities, labels, recurring tasks, drag & drop, search, filters)
+2. **Design** – What's the visual style? (e.g. minimal, material, custom theme, dark mode, responsive/mobile-first)
+3. **Tech stack** – Frontend framework, backend language, database, API style (REST/GraphQL/tRPC), auth approach
+4. **Infrastructure** – Hosting, CI/CD, containerization, local dev setup
+5. **Non-functional requirements** – Performance expectations, offline support, multi-user/collaboration, i18n
+
+Once we've aligned on all of the above, summarize the decisions in a structured spec document.
+
+Then — and only then — set up the development environment:
+- Create a `devbox.json` using Devbox (https://www.jetify.com/devbox) with all required tools and runtimes
+- Run `devbox shell` to validate the environment
+- Scaffold the initial project structure based on our agreed stack
+
+Do not write any application code until the devbox environment is confirmed working and I give you the green light.
+
+Let's start: ask me the first group of questions.

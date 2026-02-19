@@ -1,0 +1,13 @@
+version: v2
+
+modules:
+  - path: backend/proto
+    name: buf.build/riedel/ztue
+
+lint:
+  use:
+    - STANDARD
+
+breaking:
+  use:
+    - FILE

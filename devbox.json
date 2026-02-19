@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.13.6/.schema/devbox.schema.json",
+  "packages": [
+    "go@latest",
+    "flutter@latest",
+    "protobuf@latest",
+    "buf@latest",
+    "docker-compose@latest",
+    "jdk21"
+  ],
+  "shell": {
+    "init_hook": [
+      "export ANDROID_HOME=\"$HOME/Android/sdk\"",
+      "export PATH=\"$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH\"",
+      "echo 'ztue dev environment ready'"
+    ],
+    "scripts": {
+      "backend": "cd backend && go run ./cmd/server",
+      "proto": "cd backend && buf generate",
+      "lint:proto": "cd backend && buf lint",
+      "test:backend": "cd backend && go test ./...",
+      "test:mobile": "cd mobile && flutter test",
+      "up": "docker-compose up"
+    }
+  }
+}

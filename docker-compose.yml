@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: ztue-backend:dev
+    container_name: ztue-backend
+    ports:
+      - "50051:50051"
+    environment:
+      ZTUE_ADDR: ":50051"
+      ZTUE_DB_PATH: "/data/ztue.db"
+    volumes:
+      - ztue-data:/data
+    restart: unless-stopped
+
+volumes:
+  ztue-data:
+    driver: local
