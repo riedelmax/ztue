@@ -2,28 +2,28 @@ syntax = "proto3";
 
 package ztue.v1;
 
-option go_package = "github.com/riedel/ztue/internal/infrastructure/grpc/pb;pb";
-
 import "google/protobuf/timestamp.proto";
+
+option go_package = "github.com/riedel/ztue/internal/infrastructure/grpc/pb;pb";
 
 // ─── Core types ───────────────────────────────────────────────────────────────
 
 message List {
-  string id         = 1;
-  string user_id    = 2;
-  string name       = 3;
-  int32  position   = 4;
+  string id = 1;
+  string user_id = 2;
+  string name = 3;
+  int32 position = 4;
   google.protobuf.Timestamp created_at = 5;
 }
 
 message Todo {
-  string id           = 1;
-  string user_id      = 2;
-  string list_id      = 3;
-  string title        = 4;
-  optional google.protobuf.Timestamp due_date      = 5;
-  optional google.protobuf.Timestamp completed_at  = 6;
-  google.protobuf.Timestamp          created_at    = 7;
+  string id = 1;
+  string user_id = 2;
+  string list_id = 3;
+  string title = 4;
+  optional google.protobuf.Timestamp due_date = 5;
+  optional google.protobuf.Timestamp completed_at = 6;
+  google.protobuf.Timestamp created_at = 7;
 }
 
 // ─── List RPCs ────────────────────────────────────────────────────────────────
@@ -38,7 +38,7 @@ message ListListsResponse {
 
 message CreateListRequest {
   string user_id = 1;
-  string name    = 2;
+  string name = 2;
 }
 
 message CreateListResponse {
@@ -46,7 +46,7 @@ message CreateListResponse {
 }
 
 message DeleteListRequest {
-  string id      = 1;
+  string id = 1;
   string user_id = 2;
 }
 
@@ -55,8 +55,8 @@ message DeleteListResponse {}
 // ─── Todo RPCs ────────────────────────────────────────────────────────────────
 
 message ListTodosRequest {
-  string user_id  = 1;
-  string list_id  = 2;
+  string user_id = 1;
+  string list_id = 2;
 }
 
 message ListTodosResponse {
@@ -64,9 +64,9 @@ message ListTodosResponse {
 }
 
 message CreateTodoRequest {
-  string user_id  = 1;
-  string list_id  = 2;
-  string title    = 3;
+  string user_id = 1;
+  string list_id = 2;
+  string title = 3;
   optional google.protobuf.Timestamp due_date = 4;
 }
 
@@ -75,9 +75,9 @@ message CreateTodoResponse {
 }
 
 message UpdateTodoRequest {
-  string id      = 1;
+  string id = 1;
   string user_id = 2;
-  optional bool  completed = 3;
+  optional bool completed = 3;
   optional google.protobuf.Timestamp due_date = 4;
 }
 
@@ -86,7 +86,7 @@ message UpdateTodoResponse {
 }
 
 message DeleteTodoRequest {
-  string id      = 1;
+  string id = 1;
   string user_id = 2;
 }
 
@@ -95,12 +95,12 @@ message DeleteTodoResponse {}
 // ─── Service ─────────────────────────────────────────────────────────────────
 
 service TodoService {
-  rpc ListLists  (ListListsRequest)  returns (ListListsResponse);
-  rpc CreateList (CreateListRequest) returns (CreateListResponse);
-  rpc DeleteList (DeleteListRequest) returns (DeleteListResponse);
+  rpc ListLists(ListListsRequest) returns (ListListsResponse);
+  rpc CreateList(CreateListRequest) returns (CreateListResponse);
+  rpc DeleteList(DeleteListRequest) returns (DeleteListResponse);
 
-  rpc ListTodos  (ListTodosRequest)  returns (ListTodosResponse);
-  rpc CreateTodo (CreateTodoRequest) returns (CreateTodoResponse);
-  rpc UpdateTodo (UpdateTodoRequest) returns (UpdateTodoResponse);
-  rpc DeleteTodo (DeleteTodoRequest) returns (DeleteTodoResponse);
+  rpc ListTodos(ListTodosRequest) returns (ListTodosResponse);
+  rpc CreateTodo(CreateTodoRequest) returns (CreateTodoResponse);
+  rpc UpdateTodo(UpdateTodoRequest) returns (UpdateTodoResponse);
+  rpc DeleteTodo(DeleteTodoRequest) returns (DeleteTodoResponse);
 }
