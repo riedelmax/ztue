@@ -1,12 +1,16 @@
 import 'package:flutter/material.dart';
 import 'screens/lists_screen.dart';
+import 'services/todo_service.dart';
 
 void main() {
-  runApp(const ZtueApp());
+  final service = TodoService('10.0.2.2', 50051);
+  runApp(ZtueApp(service: service));
 }
 
 class ZtueApp extends StatelessWidget {
-  const ZtueApp({super.key});
+  final TodoService service;
+
+  const ZtueApp({super.key, required this.service});
 
   @override
   Widget build(BuildContext context) {
@@ -24,7 +28,7 @@ class ZtueApp extends StatelessWidget {
           centerTitle: false,
         ),
       ),
-      home: const ListsScreen(),
+      home: ListsScreen(service: service),
     );
   }
 }
