@@ -12,7 +12,7 @@ import (
 
 	apptodo "github.com/riedel/ztue/internal/application/todo"
 	tododom "github.com/riedel/ztue/internal/domain/todo"
-	pb "github.com/riedel/ztue/internal/infrastructure/grpc/pb"
+	pb "github.com/riedel/ztue/internal/infrastructure/grpc/pb/ztue/v1"
 )
 
 // Handler implements pb.TodoServiceServer.

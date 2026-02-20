@@ -12,7 +12,7 @@ import (
 	apptodo "github.com/riedel/ztue/internal/application/todo"
 	"github.com/riedel/ztue/internal/db"
 	grpchandler "github.com/riedel/ztue/internal/infrastructure/grpc"
-	pb "github.com/riedel/ztue/internal/infrastructure/grpc/pb"
+	pb "github.com/riedel/ztue/internal/infrastructure/grpc/pb/ztue/v1"
 	"github.com/riedel/ztue/internal/infrastructure/persistence"
 
 	_ "modernc.org/sqlite"
