@@ -32,6 +32,11 @@ func main() {
 		log.Fatalf("migrate database: %v", err)
 	}
 
+	const defaultUserID = "user-1"
+	if _, err := sqlDB.Exec(`INSERT OR IGNORE INTO users (id) VALUES (?)`, defaultUserID); err != nil {
+		log.Fatalf("seed default user: %v", err)
+	}
+
 	listRepo := persistence.NewSQLiteListRepository(sqlDB)
 	todoRepo := persistence.NewSQLiteTodoRepository(sqlDB)
 	svc := apptodo.NewService(listRepo, todoRepo)

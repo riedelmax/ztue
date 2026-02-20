@@ -9,7 +9,6 @@ package pb
 import (
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
 	reflect "reflect"
 	sync "sync"
@@ -331,6 +330,50 @@ func (x *CreateListRequest) GetName() string {
 	return ""
 }
 
+type CreateListResponse struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	List          *List                  `protobuf:"bytes,1,opt,name=list,proto3" json:"list,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *CreateListResponse) Reset() {
+	*x = CreateListResponse{}
+	mi := &file_ztue_v1_todo_proto_msgTypes[5]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *CreateListResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*CreateListResponse) ProtoMessage() {}
+
+func (x *CreateListResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_ztue_v1_todo_proto_msgTypes[5]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use CreateListResponse.ProtoReflect.Descriptor instead.
+func (*CreateListResponse) Descriptor() ([]byte, []int) {
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{5}
+}
+
+func (x *CreateListResponse) GetList() *List {
+	if x != nil {
+		return x.List
+	}
+	return nil
+}
+
 type DeleteListRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Id            string                 `protobuf:"bytes,1,opt,name=id,proto3" json:"id,omitempty"`
@@ -341,7 +384,7 @@ type DeleteListRequest struct {
 
 func (x *DeleteListRequest) Reset() {
 	*x = DeleteListRequest{}
-	mi := &file_ztue_v1_todo_proto_msgTypes[5]
+	mi := &file_ztue_v1_todo_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -353,7 +396,7 @@ func (x *DeleteListRequest) String() string {
 func (*DeleteListRequest) ProtoMessage() {}
 
 func (x *DeleteListRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_ztue_v1_todo_proto_msgTypes[5]
+	mi := &file_ztue_v1_todo_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -366,7 +409,7 @@ func (x *DeleteListRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteListRequest.ProtoReflect.Descriptor instead.
 func (*DeleteListRequest) Descriptor() ([]byte, []int) {
-	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{5}
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *DeleteListRequest) GetId() string {
@@ -383,6 +426,42 @@ func (x *DeleteListRequest) GetUserId() string {
 	return ""
 }
 
+type DeleteListResponse struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *DeleteListResponse) Reset() {
+	*x = DeleteListResponse{}
+	mi := &file_ztue_v1_todo_proto_msgTypes[7]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *DeleteListResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*DeleteListResponse) ProtoMessage() {}
+
+func (x *DeleteListResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_ztue_v1_todo_proto_msgTypes[7]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use DeleteListResponse.ProtoReflect.Descriptor instead.
+func (*DeleteListResponse) Descriptor() ([]byte, []int) {
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{7}
+}
+
 type ListTodosRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	UserId        string                 `protobuf:"bytes,1,opt,name=user_id,json=userId,proto3" json:"user_id,omitempty"`
@@ -393,7 +472,7 @@ type ListTodosRequest struct {
 
 func (x *ListTodosRequest) Reset() {
 	*x = ListTodosRequest{}
-	mi := &file_ztue_v1_todo_proto_msgTypes[6]
+	mi := &file_ztue_v1_todo_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -405,7 +484,7 @@ func (x *ListTodosRequest) String() string {
 func (*ListTodosRequest) ProtoMessage() {}
 
 func (x *ListTodosRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_ztue_v1_todo_proto_msgTypes[6]
+	mi := &file_ztue_v1_todo_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -418,7 +497,7 @@ func (x *ListTodosRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListTodosRequest.ProtoReflect.Descriptor instead.
 func (*ListTodosRequest) Descriptor() ([]byte, []int) {
-	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{6}
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListTodosRequest) GetUserId() string {
@@ -444,7 +523,7 @@ type ListTodosResponse struct {
 
 func (x *ListTodosResponse) Reset() {
 	*x = ListTodosResponse{}
-	mi := &file_ztue_v1_todo_proto_msgTypes[7]
+	mi := &file_ztue_v1_todo_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -456,7 +535,7 @@ func (x *ListTodosResponse) String() string {
 func (*ListTodosResponse) ProtoMessage() {}
 
 func (x *ListTodosResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_ztue_v1_todo_proto_msgTypes[7]
+	mi := &file_ztue_v1_todo_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -469,7 +548,7 @@ func (x *ListTodosResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListTodosResponse.ProtoReflect.Descriptor instead.
 func (*ListTodosResponse) Descriptor() ([]byte, []int) {
-	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{7}
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListTodosResponse) GetTodos() []*Todo {
@@ -491,7 +570,7 @@ type CreateTodoRequest struct {
 
 func (x *CreateTodoRequest) Reset() {
 	*x = CreateTodoRequest{}
-	mi := &file_ztue_v1_todo_proto_msgTypes[8]
+	mi := &file_ztue_v1_todo_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -503,7 +582,7 @@ func (x *CreateTodoRequest) String() string {
 func (*CreateTodoRequest) ProtoMessage() {}
 
 func (x *CreateTodoRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_ztue_v1_todo_proto_msgTypes[8]
+	mi := &file_ztue_v1_todo_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -516,7 +595,7 @@ func (x *CreateTodoRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateTodoRequest.ProtoReflect.Descriptor instead.
 func (*CreateTodoRequest) Descriptor() ([]byte, []int) {
-	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{8}
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *CreateTodoRequest) GetUserId() string {
@@ -547,6 +626,50 @@ func (x *CreateTodoRequest) GetDueDate() *timestamppb.Timestamp {
 	return nil
 }
 
+type CreateTodoResponse struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Todo          *Todo                  `protobuf:"bytes,1,opt,name=todo,proto3" json:"todo,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *CreateTodoResponse) Reset() {
+	*x = CreateTodoResponse{}
+	mi := &file_ztue_v1_todo_proto_msgTypes[11]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *CreateTodoResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*CreateTodoResponse) ProtoMessage() {}
+
+func (x *CreateTodoResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_ztue_v1_todo_proto_msgTypes[11]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use CreateTodoResponse.ProtoReflect.Descriptor instead.
+func (*CreateTodoResponse) Descriptor() ([]byte, []int) {
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{11}
+}
+
+func (x *CreateTodoResponse) GetTodo() *Todo {
+	if x != nil {
+		return x.Todo
+	}
+	return nil
+}
+
 type UpdateTodoRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Id            string                 `protobuf:"bytes,1,opt,name=id,proto3" json:"id,omitempty"`
@@ -559,7 +682,7 @@ type UpdateTodoRequest struct {
 
 func (x *UpdateTodoRequest) Reset() {
 	*x = UpdateTodoRequest{}
-	mi := &file_ztue_v1_todo_proto_msgTypes[9]
+	mi := &file_ztue_v1_todo_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -571,7 +694,7 @@ func (x *UpdateTodoRequest) String() string {
 func (*UpdateTodoRequest) ProtoMessage() {}
 
 func (x *UpdateTodoRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_ztue_v1_todo_proto_msgTypes[9]
+	mi := &file_ztue_v1_todo_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -584,7 +707,7 @@ func (x *UpdateTodoRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateTodoRequest.ProtoReflect.Descriptor instead.
 func (*UpdateTodoRequest) Descriptor() ([]byte, []int) {
-	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{9}
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *UpdateTodoRequest) GetId() string {
@@ -615,6 +738,50 @@ func (x *UpdateTodoRequest) GetDueDate() *timestamppb.Timestamp {
 	return nil
 }
 
+type UpdateTodoResponse struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Todo          *Todo                  `protobuf:"bytes,1,opt,name=todo,proto3" json:"todo,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *UpdateTodoResponse) Reset() {
+	*x = UpdateTodoResponse{}
+	mi := &file_ztue_v1_todo_proto_msgTypes[13]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *UpdateTodoResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*UpdateTodoResponse) ProtoMessage() {}
+
+func (x *UpdateTodoResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_ztue_v1_todo_proto_msgTypes[13]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use UpdateTodoResponse.ProtoReflect.Descriptor instead.
+func (*UpdateTodoResponse) Descriptor() ([]byte, []int) {
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{13}
+}
+
+func (x *UpdateTodoResponse) GetTodo() *Todo {
+	if x != nil {
+		return x.Todo
+	}
+	return nil
+}
+
 type DeleteTodoRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Id            string                 `protobuf:"bytes,1,opt,name=id,proto3" json:"id,omitempty"`
@@ -625,7 +792,7 @@ type DeleteTodoRequest struct {
 
 func (x *DeleteTodoRequest) Reset() {
 	*x = DeleteTodoRequest{}
-	mi := &file_ztue_v1_todo_proto_msgTypes[10]
+	mi := &file_ztue_v1_todo_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -637,7 +804,7 @@ func (x *DeleteTodoRequest) String() string {
 func (*DeleteTodoRequest) ProtoMessage() {}
 
 func (x *DeleteTodoRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_ztue_v1_todo_proto_msgTypes[10]
+	mi := &file_ztue_v1_todo_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -650,7 +817,7 @@ func (x *DeleteTodoRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteTodoRequest.ProtoReflect.Descriptor instead.
 func (*DeleteTodoRequest) Descriptor() ([]byte, []int) {
-	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{10}
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *DeleteTodoRequest) GetId() string {
@@ -667,11 +834,47 @@ func (x *DeleteTodoRequest) GetUserId() string {
 	return ""
 }
 
+type DeleteTodoResponse struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *DeleteTodoResponse) Reset() {
+	*x = DeleteTodoResponse{}
+	mi := &file_ztue_v1_todo_proto_msgTypes[15]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *DeleteTodoResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*DeleteTodoResponse) ProtoMessage() {}
+
+func (x *DeleteTodoResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_ztue_v1_todo_proto_msgTypes[15]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use DeleteTodoResponse.ProtoReflect.Descriptor instead.
+func (*DeleteTodoResponse) Descriptor() ([]byte, []int) {
+	return file_ztue_v1_todo_proto_rawDescGZIP(), []int{15}
+}
+
 var File_ztue_v1_todo_proto protoreflect.FileDescriptor
 
 const file_ztue_v1_todo_proto_rawDesc = "" +
 	"\n" +
-	"\x12ztue/v1/todo.proto\x12\aztue.v1\x1a\x1bgoogle/protobuf/empty.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\x9a\x01\n" +
+	"\x12ztue/v1/todo.proto\x12\aztue.v1\x1a\x1fgoogle/protobuf/timestamp.proto\"\x9a\x01\n" +
 	"\x04List\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x17\n" +
 	"\auser_id\x18\x02 \x01(\tR\x06userId\x12\x12\n" +
@@ -696,10 +899,13 @@ const file_ztue_v1_todo_proto_rawDesc = "" +
 	"\x05lists\x18\x01 \x03(\v2\r.ztue.v1.ListR\x05lists\"@\n" +
 	"\x11CreateListRequest\x12\x17\n" +
 	"\auser_id\x18\x01 \x01(\tR\x06userId\x12\x12\n" +
-	"\x04name\x18\x02 \x01(\tR\x04name\"<\n" +
+	"\x04name\x18\x02 \x01(\tR\x04name\"7\n" +
+	"\x12CreateListResponse\x12!\n" +
+	"\x04list\x18\x01 \x01(\v2\r.ztue.v1.ListR\x04list\"<\n" +
 	"\x11DeleteListRequest\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x17\n" +
-	"\auser_id\x18\x02 \x01(\tR\x06userId\"D\n" +
+	"\auser_id\x18\x02 \x01(\tR\x06userId\"\x14\n" +
+	"\x12DeleteListResponse\"D\n" +
 	"\x10ListTodosRequest\x12\x17\n" +
 	"\auser_id\x18\x01 \x01(\tR\x06userId\x12\x17\n" +
 	"\alist_id\x18\x02 \x01(\tR\x06listId\"8\n" +
@@ -710,7 +916,9 @@ const file_ztue_v1_todo_proto_rawDesc = "" +
 	"\alist_id\x18\x02 \x01(\tR\x06listId\x12\x14\n" +
 	"\x05title\x18\x03 \x01(\tR\x05title\x12:\n" +
 	"\bdue_date\x18\x04 \x01(\v2\x1a.google.protobuf.TimestampH\x00R\adueDate\x88\x01\x01B\v\n" +
-	"\t_due_date\"\xb6\x01\n" +
+	"\t_due_date\"7\n" +
+	"\x12CreateTodoResponse\x12!\n" +
+	"\x04todo\x18\x01 \x01(\v2\r.ztue.v1.TodoR\x04todo\"\xb6\x01\n" +
 	"\x11UpdateTodoRequest\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x17\n" +
 	"\auser_id\x18\x02 \x01(\tR\x06userId\x12!\n" +
@@ -718,23 +926,26 @@ const file_ztue_v1_todo_proto_rawDesc = "" +
 	"\bdue_date\x18\x04 \x01(\v2\x1a.google.protobuf.TimestampH\x01R\adueDate\x88\x01\x01B\f\n" +
 	"\n" +
 	"_completedB\v\n" +
-	"\t_due_date\"<\n" +
+	"\t_due_date\"7\n" +
+	"\x12UpdateTodoResponse\x12!\n" +
+	"\x04todo\x18\x01 \x01(\v2\r.ztue.v1.TodoR\x04todo\"<\n" +
 	"\x11DeleteTodoRequest\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x17\n" +
-	"\auser_id\x18\x02 \x01(\tR\x06userId2\xc4\x03\n" +
+	"\auser_id\x18\x02 \x01(\tR\x06userId\"\x14\n" +
+	"\x12DeleteTodoResponse2\xf8\x03\n" +
 	"\vTodoService\x12B\n" +
-	"\tListLists\x12\x19.ztue.v1.ListListsRequest\x1a\x1a.ztue.v1.ListListsResponse\x127\n" +
+	"\tListLists\x12\x19.ztue.v1.ListListsRequest\x1a\x1a.ztue.v1.ListListsResponse\x12E\n" +
 	"\n" +
-	"CreateList\x12\x1a.ztue.v1.CreateListRequest\x1a\r.ztue.v1.List\x12@\n" +
+	"CreateList\x12\x1a.ztue.v1.CreateListRequest\x1a\x1b.ztue.v1.CreateListResponse\x12E\n" +
 	"\n" +
-	"DeleteList\x12\x1a.ztue.v1.DeleteListRequest\x1a\x16.google.protobuf.Empty\x12B\n" +
-	"\tListTodos\x12\x19.ztue.v1.ListTodosRequest\x1a\x1a.ztue.v1.ListTodosResponse\x127\n" +
+	"DeleteList\x12\x1a.ztue.v1.DeleteListRequest\x1a\x1b.ztue.v1.DeleteListResponse\x12B\n" +
+	"\tListTodos\x12\x19.ztue.v1.ListTodosRequest\x1a\x1a.ztue.v1.ListTodosResponse\x12E\n" +
 	"\n" +
-	"CreateTodo\x12\x1a.ztue.v1.CreateTodoRequest\x1a\r.ztue.v1.Todo\x127\n" +
+	"CreateTodo\x12\x1a.ztue.v1.CreateTodoRequest\x1a\x1b.ztue.v1.CreateTodoResponse\x12E\n" +
 	"\n" +
-	"UpdateTodo\x12\x1a.ztue.v1.UpdateTodoRequest\x1a\r.ztue.v1.Todo\x12@\n" +
+	"UpdateTodo\x12\x1a.ztue.v1.UpdateTodoRequest\x1a\x1b.ztue.v1.UpdateTodoResponse\x12E\n" +
 	"\n" +
-	"DeleteTodo\x12\x1a.ztue.v1.DeleteTodoRequest\x1a\x16.google.protobuf.EmptyB;Z9github.com/riedel/ztue/internal/infrastructure/grpc/pb;pbb\x06proto3"
+	"DeleteTodo\x12\x1a.ztue.v1.DeleteTodoRequest\x1a\x1b.ztue.v1.DeleteTodoResponseB;Z9github.com/riedel/ztue/internal/infrastructure/grpc/pb;pbb\x06proto3"
 
 var (
 	file_ztue_v1_todo_proto_rawDescOnce sync.Once
@@ -748,50 +959,57 @@ func file_ztue_v1_todo_proto_rawDescGZIP() []byte {
 	return file_ztue_v1_todo_proto_rawDescData
 }
 
-var file_ztue_v1_todo_proto_msgTypes = make([]protoimpl.MessageInfo, 11)
+var file_ztue_v1_todo_proto_msgTypes = make([]protoimpl.MessageInfo, 16)
 var file_ztue_v1_todo_proto_goTypes = []any{
 	(*List)(nil),                  // 0: ztue.v1.List
 	(*Todo)(nil),                  // 1: ztue.v1.Todo
 	(*ListListsRequest)(nil),      // 2: ztue.v1.ListListsRequest
 	(*ListListsResponse)(nil),     // 3: ztue.v1.ListListsResponse
 	(*CreateListRequest)(nil),     // 4: ztue.v1.CreateListRequest
-	(*DeleteListRequest)(nil),     // 5: ztue.v1.DeleteListRequest
-	(*ListTodosRequest)(nil),      // 6: ztue.v1.ListTodosRequest
-	(*ListTodosResponse)(nil),     // 7: ztue.v1.ListTodosResponse
-	(*CreateTodoRequest)(nil),     // 8: ztue.v1.CreateTodoRequest
-	(*UpdateTodoRequest)(nil),     // 9: ztue.v1.UpdateTodoRequest
-	(*DeleteTodoRequest)(nil),     // 10: ztue.v1.DeleteTodoRequest
-	(*timestamppb.Timestamp)(nil), // 11: google.protobuf.Timestamp
-	(*emptypb.Empty)(nil),         // 12: google.protobuf.Empty
+	(*CreateListResponse)(nil),    // 5: ztue.v1.CreateListResponse
+	(*DeleteListRequest)(nil),     // 6: ztue.v1.DeleteListRequest
+	(*DeleteListResponse)(nil),    // 7: ztue.v1.DeleteListResponse
+	(*ListTodosRequest)(nil),      // 8: ztue.v1.ListTodosRequest
+	(*ListTodosResponse)(nil),     // 9: ztue.v1.ListTodosResponse
+	(*CreateTodoRequest)(nil),     // 10: ztue.v1.CreateTodoRequest
+	(*CreateTodoResponse)(nil),    // 11: ztue.v1.CreateTodoResponse
+	(*UpdateTodoRequest)(nil),     // 12: ztue.v1.UpdateTodoRequest
+	(*UpdateTodoResponse)(nil),    // 13: ztue.v1.UpdateTodoResponse
+	(*DeleteTodoRequest)(nil),     // 14: ztue.v1.DeleteTodoRequest
+	(*DeleteTodoResponse)(nil),    // 15: ztue.v1.DeleteTodoResponse
+	(*timestamppb.Timestamp)(nil), // 16: google.protobuf.Timestamp
 }
 var file_ztue_v1_todo_proto_depIdxs = []int32{
-	11, // 0: ztue.v1.List.created_at:type_name -> google.protobuf.Timestamp
-	11, // 1: ztue.v1.Todo.due_date:type_name -> google.protobuf.Timestamp
-	11, // 2: ztue.v1.Todo.completed_at:type_name -> google.protobuf.Timestamp
-	11, // 3: ztue.v1.Todo.created_at:type_name -> google.protobuf.Timestamp
+	16, // 0: ztue.v1.List.created_at:type_name -> google.protobuf.Timestamp
+	16, // 1: ztue.v1.Todo.due_date:type_name -> google.protobuf.Timestamp
+	16, // 2: ztue.v1.Todo.completed_at:type_name -> google.protobuf.Timestamp
+	16, // 3: ztue.v1.Todo.created_at:type_name -> google.protobuf.Timestamp
 	0,  // 4: ztue.v1.ListListsResponse.lists:type_name -> ztue.v1.List
-	1,  // 5: ztue.v1.ListTodosResponse.todos:type_name -> ztue.v1.Todo
-	11, // 6: ztue.v1.CreateTodoRequest.due_date:type_name -> google.protobuf.Timestamp
-	11, // 7: ztue.v1.UpdateTodoRequest.due_date:type_name -> google.protobuf.Timestamp
-	2,  // 8: ztue.v1.TodoService.ListLists:input_type -> ztue.v1.ListListsRequest
-	4,  // 9: ztue.v1.TodoService.CreateList:input_type -> ztue.v1.CreateListRequest
-	5,  // 10: ztue.v1.TodoService.DeleteList:input_type -> ztue.v1.DeleteListRequest
-	6,  // 11: ztue.v1.TodoService.ListTodos:input_type -> ztue.v1.ListTodosRequest
-	8,  // 12: ztue.v1.TodoService.CreateTodo:input_type -> ztue.v1.CreateTodoRequest
-	9,  // 13: ztue.v1.TodoService.UpdateTodo:input_type -> ztue.v1.UpdateTodoRequest
-	10, // 14: ztue.v1.TodoService.DeleteTodo:input_type -> ztue.v1.DeleteTodoRequest
-	3,  // 15: ztue.v1.TodoService.ListLists:output_type -> ztue.v1.ListListsResponse
-	0,  // 16: ztue.v1.TodoService.CreateList:output_type -> ztue.v1.List
-	12, // 17: ztue.v1.TodoService.DeleteList:output_type -> google.protobuf.Empty
-	7,  // 18: ztue.v1.TodoService.ListTodos:output_type -> ztue.v1.ListTodosResponse
-	1,  // 19: ztue.v1.TodoService.CreateTodo:output_type -> ztue.v1.Todo
-	1,  // 20: ztue.v1.TodoService.UpdateTodo:output_type -> ztue.v1.Todo
-	12, // 21: ztue.v1.TodoService.DeleteTodo:output_type -> google.protobuf.Empty
-	15, // [15:22] is the sub-list for method output_type
-	8,  // [8:15] is the sub-list for method input_type
-	8,  // [8:8] is the sub-list for extension type_name
-	8,  // [8:8] is the sub-list for extension extendee
-	0,  // [0:8] is the sub-list for field type_name
+	0,  // 5: ztue.v1.CreateListResponse.list:type_name -> ztue.v1.List
+	1,  // 6: ztue.v1.ListTodosResponse.todos:type_name -> ztue.v1.Todo
+	16, // 7: ztue.v1.CreateTodoRequest.due_date:type_name -> google.protobuf.Timestamp
+	1,  // 8: ztue.v1.CreateTodoResponse.todo:type_name -> ztue.v1.Todo
+	16, // 9: ztue.v1.UpdateTodoRequest.due_date:type_name -> google.protobuf.Timestamp
+	1,  // 10: ztue.v1.UpdateTodoResponse.todo:type_name -> ztue.v1.Todo
+	2,  // 11: ztue.v1.TodoService.ListLists:input_type -> ztue.v1.ListListsRequest
+	4,  // 12: ztue.v1.TodoService.CreateList:input_type -> ztue.v1.CreateListRequest
+	6,  // 13: ztue.v1.TodoService.DeleteList:input_type -> ztue.v1.DeleteListRequest
+	8,  // 14: ztue.v1.TodoService.ListTodos:input_type -> ztue.v1.ListTodosRequest
+	10, // 15: ztue.v1.TodoService.CreateTodo:input_type -> ztue.v1.CreateTodoRequest
+	12, // 16: ztue.v1.TodoService.UpdateTodo:input_type -> ztue.v1.UpdateTodoRequest
+	14, // 17: ztue.v1.TodoService.DeleteTodo:input_type -> ztue.v1.DeleteTodoRequest
+	3,  // 18: ztue.v1.TodoService.ListLists:output_type -> ztue.v1.ListListsResponse
+	5,  // 19: ztue.v1.TodoService.CreateList:output_type -> ztue.v1.CreateListResponse
+	7,  // 20: ztue.v1.TodoService.DeleteList:output_type -> ztue.v1.DeleteListResponse
+	9,  // 21: ztue.v1.TodoService.ListTodos:output_type -> ztue.v1.ListTodosResponse
+	11, // 22: ztue.v1.TodoService.CreateTodo:output_type -> ztue.v1.CreateTodoResponse
+	13, // 23: ztue.v1.TodoService.UpdateTodo:output_type -> ztue.v1.UpdateTodoResponse
+	15, // 24: ztue.v1.TodoService.DeleteTodo:output_type -> ztue.v1.DeleteTodoResponse
+	18, // [18:25] is the sub-list for method output_type
+	11, // [11:18] is the sub-list for method input_type
+	11, // [11:11] is the sub-list for extension type_name
+	11, // [11:11] is the sub-list for extension extendee
+	0,  // [0:11] is the sub-list for field type_name
 }
 
 func init() { file_ztue_v1_todo_proto_init() }
@@ -800,15 +1018,15 @@ func file_ztue_v1_todo_proto_init() {
 		return
 	}
 	file_ztue_v1_todo_proto_msgTypes[1].OneofWrappers = []any{}
-	file_ztue_v1_todo_proto_msgTypes[8].OneofWrappers = []any{}
-	file_ztue_v1_todo_proto_msgTypes[9].OneofWrappers = []any{}
+	file_ztue_v1_todo_proto_msgTypes[10].OneofWrappers = []any{}
+	file_ztue_v1_todo_proto_msgTypes[12].OneofWrappers = []any{}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_ztue_v1_todo_proto_rawDesc), len(file_ztue_v1_todo_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   11,
+			NumMessages:   16,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

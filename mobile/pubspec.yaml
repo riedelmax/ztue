@@ -11,8 +11,8 @@ dependencies:
     sdk: flutter
 
   # gRPC + protobuf
-  grpc: ^4.0.0
-  protobuf: ^3.1.0
+  grpc: ^5.0.0
+  protobuf: ^6.0.0
   fixnum: ^1.1.0            # required by generated proto stubs
 
   # Utilities
